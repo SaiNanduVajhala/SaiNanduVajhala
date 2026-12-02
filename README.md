@@ -44,7 +44,7 @@
 
 <h2 align="center"><img src="icons/layers.svg" width="24" height="24" valign="middle" /> <em>Tech Stack</em></h2>
 
-<h3 align="center">Languages</h3>
+<!-- <h3 align="center">Languages</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -128,7 +128,18 @@
   <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
+</p> -->
+## Tech Stack
+
+| | |
+|---|---|
+| **Languages** | C · Java · Python · JavaScript · TypeScript · HTML5 · CSS3 · R · LaTeX · Markdown |
+| **Frameworks** | React · Next.js · Angular · AngularJS · Node.js · Express.js · Django · Django REST · FastAPI · Flask |
+| **Libraries & Tools** | OpenCV · OpenGL · React Router · React Hook Form · Three.js · Vite · Nodemon · Anaconda · CUDA · Postman · OpenAPI · Notion |
+| **ML & Data** | Keras · Matplotlib · MLflow · NumPy · Pandas · PyTorch · scikit-learn · SciPy · TensorFlow |
+| **Databases** | MongoDB · MySQL · PostgreSQL · SQLite · Redis · Supabase · Firebase |
+| **Cloud & Deployment** | AWS · Google Cloud · Netlify · Vercel · Render · Docker · Kubernetes |
+| **Developer Tools** | Git · GitHub · GitHub Actions |
 
 <br/>
 
@@ -174,11 +185,11 @@
 <br/>
 
 <h2 align="center"><img src="icons/stats.svg" width="24" height="24" valign="middle" /> <em>Statistics</em></h2>
-<div align="center">
+<!-- <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=SaiNanduVajhala&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&hide_border=false" width="100%" alt="GitHub activity graph" />
-</div>
+</div> -->
 
-<br/>
+<!-- <br/> -->
 
 <div align="center">
   <picture>
@@ -189,10 +200,21 @@
 </div>
 
 <br/>
+<!-- <img src="koi/koi.gif" width="50%" alt="My koi" />
+<br/> -->
+<img align="left" src="koi/koi.gif" width="30%" alt="A pixel-art koi generated from my GitHub activity">
 
-<h2 align="center"><img src="icons/github.svg" width="24" height="24" valign="middle" /><em> GitHub Stats</em></h2>
+**My Git-koi** <br/>
+Redrawn every night from my public GitHub activity. 
+- Its colors come from the languages I use
+- Its size from my contributions
+- Its markings from my streaks.
+Made with [git-koi](https://github.com/yalongwastaken/git-koi).
+
+<br clear="all">
+
+<!-- <h2 align="center"><img src="icons/github.svg" width="24" height="24" valign="middle" /><em> GitHub Stats</em></h2>
 <p align="center">
   <img src="https://camo.githubusercontent.com/35e61b89e3d5ac696a4ce29ca0a53e66a3559a5499e1828a39d0476ae704033d/68747470733a2f2f6769746875622d726561646d652d73746174732e7368696f6e2e6465762f6170693f757365726e616d653d5361694e616e647556616a68616c61267468656d653d6461726b26686964655f626f726465723d66616c736526696e636c7564655f616c6c5f636f6d6d6974733d7472756526636f756e745f707269766174653d74727565" height="165" alt="GitHub stats" />
   <img src="https://camo.githubusercontent.com/0b3a695afe806b616ea012be5d18a04809afd2b191cda8a7f1dcce397a94ca1c/68747470733a2f2f6769746875622d726561646d652d73746174732e7368696f6e2e6465762f6170692f746f702d6c616e67732f3f757365726e616d653d5361694e616e647556616a68616c61267468656d653d6461726b26686964655f626f726465723d66616c736526696e636c7564655f616c6c5f636f6d6d6974733d7472756526636f756e745f707269766174653d74727565266c61796f75743d636f6d70616374" height="165" alt="Top languages" />
-</p>
-<img src="koi/koi.gif" width="100%" alt="My koi" />
+</p> -->
