@@ -6,7 +6,7 @@
   <a href="https://www.linkedin.com/in/vajhala-sai-nandu/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://sainanduvajhala.github.io/portfolio/" target="_blank">
+  <a href="https://sainandu.is-a.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://leetcode.com/u/5a1tama/" target="_blank">
