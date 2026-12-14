@@ -201,7 +201,7 @@
 
 <br/>
 <!-- <img src="koi/koi.gif" width="50%" alt="My koi" />
-<br/> -->
+<-- <br/> -->
 <img align="left" src="koi/koi.gif" width="30%" alt="A pixel-art koi generated from my GitHub activity">
 
 **My Git-koi** <br/>
